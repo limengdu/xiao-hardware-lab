@@ -1,0 +1,20 @@
+# OS & local trash
+.DS_Store
+**/.DS_Store
+.trash/
+*.log
+.env
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Local CAD caches & >50MB full assembly STEP files
+**/enclosure/cache/
+**/enclosure/out/*_assembly.step
+
+# Local raw video & unedited media archive
+扩展板/
+*.mp4
+*.mov
