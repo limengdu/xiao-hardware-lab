@@ -43,7 +43,7 @@ A compact `54 × 46 mm` 2-layer carrier board compatible with **Seeed Studio XIA
 | **PCB Fabrication (Gerber)** | [Gerber_XIAO_Universal_23P_Carrier.zip](universal-23p-carrier/hardware/fabrication/Gerber_XIAO_Universal_23P_Carrier.zip) |
 | **Bill of Materials (BOM)** | [BOM_XIAO_Universal_23P_Carrier.xlsx](universal-23p-carrier/hardware/fabrication/BOM_XIAO_Universal_23P_Carrier.xlsx) · [CSV](universal-23p-carrier/hardware/fabrication/BOM_XIAO_Universal_23P_Carrier.csv) |
 | **Interactive Soldering Map** | [Soldering_Placement_Guide.html](universal-23p-carrier/hardware/docs/Soldering_Placement_Guide.html) |
-| **Enclosure Print Plate** | [xiao_enclosure_plate.3mf](universal-23p-carrier/enclosure/out/xiao_enclosure_plate.3mf) · [STEP](universal-23p-carrier/enclosure/out/xiao_enclosure_plate.step) |
+| **Enclosure Print Plate** | [xiao_enclosure_full_4part_plate.3mf](universal-23p-carrier/enclosure/out/xiao_enclosure_full_4part_plate.3mf) · [STEP](universal-23p-carrier/enclosure/out/xiao_enclosure_full_4part_plate.step) · [3-Part Core](universal-23p-carrier/enclosure/out/xiao_enclosure_plate.3mf) |
 
 ---
 

@@ -43,7 +43,7 @@
 | **PCB 打样文件（Gerber）** | [Gerber_XIAO_Universal_23P_Carrier.zip](universal-23p-carrier/hardware/fabrication/Gerber_XIAO_Universal_23P_Carrier.zip) |
 | **物料清单（BOM）** | [BOM_XIAO_Universal_23P_Carrier.xlsx](universal-23p-carrier/hardware/fabrication/BOM_XIAO_Universal_23P_Carrier.xlsx) · [CSV](universal-23p-carrier/hardware/fabrication/BOM_XIAO_Universal_23P_Carrier.csv) |
 | **交互式手工焊接位号图** | [Soldering_Placement_Guide.html](universal-23p-carrier/hardware/docs/Soldering_Placement_Guide.html) |
-| **外壳切片排版文件** | [xiao_enclosure_plate.3mf](universal-23p-carrier/enclosure/out/xiao_enclosure_plate.3mf) · [STEP](universal-23p-carrier/enclosure/out/xiao_enclosure_plate.step) |
+| **外壳切片排版文件** | [xiao_enclosure_full_4part_plate.3mf](universal-23p-carrier/enclosure/out/xiao_enclosure_full_4part_plate.3mf) · [STEP](universal-23p-carrier/enclosure/out/xiao_enclosure_full_4part_plate.step) · [三件核心盘](universal-23p-carrier/enclosure/out/xiao_enclosure_plate.3mf) |
 
 ---
 

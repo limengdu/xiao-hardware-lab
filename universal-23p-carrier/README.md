@@ -49,25 +49,35 @@ Snap a bare **Seeed Studio XIAO** board straight down into 23 spring-clip contac
 
 ### Optional Support-Free 3D-Printed Enclosure
 
-Stacks a `2.01"` rounded display module (`40 × 50 × 12 mm`) and a `1000 mAh` LiPo pouch battery (`47 × 41 mm`) cleanly behind the PCB while keeping all front headers and the XIAO socket fully accessible.
+Stacks a `2.01"` rounded display module (`40 × 50 × 10.8 mm`, nearly flush via a `0.45 mm` front rim) and a `1000 mAh` LiPo pouch battery (`45 × 39 × 6 mm`) behind the PCB with an optional removable top sensor cap (`20.5 mm` clear height above the PCB top surface and a `5 × 4` Grove-compatible `M2.5` mounting grid). Uses horizontal flex-arm PCB latches and open-edged wire slots on both front and rear edges so pre-wired harnesses slide in sideways without unplugging.
 
 <table>
   <tr>
-    <td width="25%" align="center">
+    <td width="33%" align="center">
       <img src="assets/renders/enclosure-pcb-side.png" alt="Enclosure PCB side render" width="100%" /><br/>
-      <sub>PCB Side</sub>
+      <sub>PCB Side (Flex Latches &amp; Open Slots)</sub>
     </td>
-    <td width="25%" align="center">
+    <td width="33%" align="center">
       <img src="assets/renders/enclosure-screen-side.png" alt="Enclosure display side render" width="100%" /><br/>
-      <sub>Display Side</sub>
+      <sub>Display Side (0.45 mm Flush Rim)</sub>
     </td>
-    <td width="25%" align="center">
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-with-sensor-cap.png" alt="Enclosure with removable sensor cap" width="100%" /><br/>
+      <sub>With 20.5 mm Sensor Cap</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
       <img src="assets/renders/enclosure-cutaway.png" alt="Enclosure internal stack cutaway" width="100%" /><br/>
-      <sub>Internal Cutaway</sub>
+      <sub>Bare Body Cutaway</sub>
     </td>
-    <td width="25%" align="center">
-      <img src="assets/renders/enclosure-print-plate.png" alt="Support-free PLA print plate" width="100%" /><br/>
-      <sub>Support-Free Plate</sub>
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-cap-cutaway.png" alt="Enclosure with sensor cap cutaway" width="100%" /><br/>
+      <sub>Full Stack Cutaway</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-full-plate.png" alt="4-part support-free PLA print plate" width="100%" /><br/>
+      <sub>4-Part Support-Free Plate</sub>
     </td>
   </tr>
 </table>
@@ -132,7 +142,7 @@ flowchart LR
 | **Battery Input** | Single-cell `3.7 V` LiPo via horizontal `JST PH 2.0 2P` (`CN_BAT`: left `+`, right `-`) |
 | **Charging Input** | `5 V` USB-C (`USB1`, power-only `TYPE-C 6P`) |
 | **Smallest SMD Package** | `0603` (imperial) resistors, capacitors, and LEDs |
-| **Optional Enclosure** | `62 × 58 × 34.8 mm` two-tone PLA, snap-fit, zero supports (`0.4 mm` nozzle, `0.2 mm` layer) |
+| **Optional Enclosure** | `64.0 × 60.0 × 28.0 mm` bare (`46.2 mm` with `20.5 mm`-clearance sensor cap), two-tone support-free PLA, horizontal flex-arm PCB latches, open-edged wire channels (`0.4 mm` nozzle, `0.2 mm` layer) |
 
 ---
 
@@ -184,8 +194,8 @@ Downloadable files: [BOM_XIAO_Universal_23P_Carrier.xlsx](hardware/fabrication/B
 | Item | Spec | Qty / Build | Notes |
 | :--- | :--- | :-: | :--- |
 | **Half-Hole Spring-Clip Test Pins** | `0.35 mm` gold-plated U-bend wire | `23 pcs` | Excluded from LCSC BOM (`J_XIAO_L / J_XIAO_R`) |
-| **LiPo Battery** *(optional)* | `3.7 V`, `JST PH 2.0 2P` plug | `1` | Enclosure bay fits `47 × 41 × 7.2 mm` (e.g. `1000 mAh`) |
-| **Rounded Display Module** *(optional)* | `2.01"` pre-housed (`40 × 50 × 12 mm`) | `1` | Fits optional enclosure cradle |
+| **LiPo Battery** *(optional)* | `3.7 V`, `JST PH 2.0 2P` plug | `1` | Enclosure bay fits `45 × 39 × 6 mm` (e.g. `1000 mAh`) |
+| **Rounded Display Module** *(optional)* | `2.01"` pre-housed (`40 × 50 × 10.8 mm`) | `1` | Fits optional enclosure cradle |
 
 ---
 
@@ -224,10 +234,12 @@ Install the spring clips **before** soldering the tall `2.54 mm` outer pin heade
 
 ### 3D-Printed Enclosure (Optional)
 
-- Ready-to-print plate: [xiao_enclosure_plate.3mf](enclosure/out/xiao_enclosure_plate.3mf) or [xiao_enclosure_plate.step](enclosure/out/xiao_enclosure_plate.step)
+- Full 4-part plate (with removable sensor cap): [xiao_enclosure_full_4part_plate.3mf](enclosure/out/xiao_enclosure_full_4part_plate.3mf) or [xiao_enclosure_full_4part_plate.step](enclosure/out/xiao_enclosure_full_4part_plate.step)
+- Core 3-part plate (bare body without cap): [xiao_enclosure_plate.3mf](enclosure/out/xiao_enclosure_plate.3mf) or [xiao_enclosure_plate.step](enclosure/out/xiao_enclosure_plate.step)
+- Standalone parts: [xiao_top_frame.3mf](enclosure/out/xiao_top_frame.3mf) / [STEP](enclosure/out/xiao_top_frame.step) and [xiao_sensor_cap.3mf](enclosure/out/xiao_sensor_cap.3mf) / [STEP](enclosure/out/xiao_sensor_cap.step)
 - Recommended settings: **PLA**, `0.4 mm` nozzle, `0.2 mm` layer height, **no supports required**, `15–20%` gyroid infill.
-- Parametric source: [enclosure/src/enclosure.py](enclosure/src/enclosure.py) (adjustable display, battery, seam clearance, and snap depth parameters).
-- Utility checks: `enclosure/src/check_interference.py` (pairwise solid interference check) and `enclosure/src/render_preview.py` (Blender studio renders).
+- Parametric source: [enclosure/src/enclosure.py](enclosure/src/enclosure.py) (adjustable display, battery, seam clearance, snap depth, and cap headroom parameters).
+- Utility checks & renders: `enclosure/src/check_interference.py` (pairwise interference, 6-DOF stack-up & wire-corridor check), `enclosure/src/render_preview.py`, and `enclosure/src/render_cap.py` (Blender studio renders).
 
 ---
 
@@ -247,18 +259,24 @@ Install the spring clips **before** soldering the tall `2.54 mm` outer pin heade
 │   │   ├── xiao-plus-23p-top.jpg
 │   │   └── xiao-standard-14p-top.jpg
 │   └── renders/
+│       ├── enclosure-cap-cutaway.png
 │       ├── enclosure-cutaway.png
+│       ├── enclosure-full-plate.png
 │       ├── enclosure-pcb-side.png
 │       ├── enclosure-print-plate.png
-│       └── enclosure-screen-side.png
+│       ├── enclosure-screen-side.png
+│       └── enclosure-with-sensor-cap.png
 ├── enclosure/
 │   ├── out/
-│   │   ├── xiao_enclosure_plate.3mf
-│   │   └── xiao_enclosure_plate.step
+│   │   ├── xiao_enclosure_full_4part_plate.{3mf,step}
+│   │   ├── xiao_enclosure_plate.{3mf,step}
+│   │   ├── xiao_sensor_cap.{3mf,step}
+│   │   └── xiao_top_frame.{3mf,step}
 │   └── src/
 │       ├── check_interference.py
 │       ├── enclosure.py
 │       ├── inspect_pcb.py
+│       ├── render_cap.py
 │       └── render_preview.py
 ├── hardware/
 │   ├── docs/

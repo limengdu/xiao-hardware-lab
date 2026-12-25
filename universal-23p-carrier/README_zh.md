@@ -49,25 +49,35 @@
 
 ### 可选免支撑 3D 打印外壳
 
-在扩展板背面堆叠一块 `2.01"` 圆角屏幕模组（`40 × 50 × 12 mm`）与一块 `1000 mAh` 软包锂电池（`47 × 41 mm`），正面所有排针与 XIAO 插槽保持完全敞开。
+在扩展板背面堆叠一块 `2.01"` 圆角屏幕模组（`40 × 50 × 10.8 mm`，配 `0.45 mm` 极窄齐平前框）与一块 `1000 mAh` 软包锂电池（`45 × 39 × 6 mm`），可选装带 `5 × 4` Grove 兼容 `M2.5` 孔阵的可拆卸顶盖（PCB 顶面净高 `20.5 mm`）。扩展板底座采用横向弹性悬臂卡扣与前后双侧敞口过线槽，接好线束无需拔线即可侧滑装入。
 
 <table>
   <tr>
-    <td width="25%" align="center">
+    <td width="33%" align="center">
       <img src="assets/renders/enclosure-pcb-side.png" alt="外壳 PCB 面效果图" width="100%" /><br/>
-      <sub>PCB 正面视角</sub>
+      <sub>PCB 正面视角（弹性卡扣与敞口过线槽）</sub>
     </td>
-    <td width="25%" align="center">
+    <td width="33%" align="center">
       <img src="assets/renders/enclosure-screen-side.png" alt="外壳屏幕面效果图" width="100%" /><br/>
-      <sub>屏幕背面视角</sub>
+      <sub>屏幕背面视角（0.45 mm 齐平前框）</sub>
     </td>
-    <td width="25%" align="center">
-      <img src="assets/renders/enclosure-cutaway.png" alt="外壳内部堆叠剖视图" width="100%" /><br/>
-      <sub>内部堆叠剖视</sub>
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-with-sensor-cap.png" alt="加装 20.5 mm 顶盖效果图" width="100%" /><br/>
+      <sub>加装 20.5 mm 传感器顶盖</sub>
     </td>
-    <td width="25%" align="center">
-      <img src="assets/renders/enclosure-print-plate.png" alt="免支撑打印排版图" width="100%" /><br/>
-      <sub>免支撑打印排版</sub>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-cutaway.png" alt="裸机外壳内部堆叠剖视图" width="100%" /><br/>
+      <sub>裸机内部堆叠剖视</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-cap-cutaway.png" alt="带顶盖整机剖视图" width="100%" /><br/>
+      <sub>带顶盖整机剖视</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/renders/enclosure-full-plate.png" alt="四件免支撑打印排版图" width="100%" /><br/>
+      <sub>四件免支撑打印排版</sub>
     </td>
   </tr>
 </table>
@@ -132,7 +142,7 @@ flowchart LR
 | **电池输入** | 单节 `3.7 V` 锂电池，卧式 `JST PH 2.0 2P`（`CN_BAT`：左正 `+`、右负 `-`） |
 | **充电输入** | `5 V` USB-C（`USB1`，纯供电 `TYPE-C 6P`） |
 | **最小贴片封装** | `0603`（英制）电阻、电容、LED |
-| **可选外壳** | `62 × 58 × 34.8 mm` 双色免支撑 PLA 卡扣壳（`0.4 mm` 喷嘴，`0.2 mm` 层高） |
+| **可选外壳** | 裸机 `64.0 × 60.0 × 28.0 mm`（配 `20.5 mm` 净高可拆卸顶盖整机 `46.2 mm`），双色免支撑 PLA，横向弹性悬臂卡扣，前后敞口过线槽（`0.4 mm` 喷嘴，`0.2 mm` 层高） |
 
 ---
 
@@ -184,8 +194,8 @@ flowchart LR
 | 配件名称 | 规格 | 单套数量 | 说明 |
 | :--- | :--- | :-: | :--- |
 | **半孔镀金测试夹针** | 线径 `0.35 mm` U 形弹性钢针 | `23 根` | 单独外采（已排除出立创 BOM） |
-| **软包锂电池**（可选） | `3.7 V`，`JST PH 2.0 2P` 插头 | `1` | 外壳电池仓适配 `47 × 41 × 7.2 mm`（如 `1000 mAh`） |
-| **圆角屏幕模组**（可选） | `2.01"` 带壳成品（`40 × 50 × 12 mm`） | `1` | 适配可选外壳屏幕仓 |
+| **软包锂电池**（可选） | `3.7 V`，`JST PH 2.0 2P` 插头 | `1` | 外壳电池仓适配 `45 × 39 × 6 mm`（如 `1000 mAh`） |
+| **圆角屏幕模组**（可选） | `2.01"` 带壳成品（`40 × 50 × 10.8 mm`） | `1` | 适配可选外壳屏幕仓 |
 
 ---
 
@@ -224,10 +234,12 @@ flowchart LR
 
 ### 3D 打印外壳（可选）
 
-- 直接切片文件：[xiao_enclosure_plate.3mf](enclosure/out/xiao_enclosure_plate.3mf) 或 [xiao_enclosure_plate.step](enclosure/out/xiao_enclosure_plate.step)
+- 四件全盘（含可拆卸传感器顶盖）：[xiao_enclosure_full_4part_plate.3mf](enclosure/out/xiao_enclosure_full_4part_plate.3mf) 或 [xiao_enclosure_full_4part_plate.step](enclosure/out/xiao_enclosure_full_4part_plate.step)
+- 三件核心盘（不含顶盖）：[xiao_enclosure_plate.3mf](enclosure/out/xiao_enclosure_plate.3mf) 或 [xiao_enclosure_plate.step](enclosure/out/xiao_enclosure_plate.step)
+- 单独零件：[xiao_top_frame.3mf](enclosure/out/xiao_top_frame.3mf) / [STEP](enclosure/out/xiao_top_frame.step) 与 [xiao_sensor_cap.3mf](enclosure/out/xiao_sensor_cap.3mf) / [STEP](enclosure/out/xiao_sensor_cap.step)
 - 推荐打印参数：**PLA**，`0.4 mm` 喷嘴，`0.2 mm` 层高，**全程免支撑**，`15–20%` 陀螺仪填充
-- 参数化源码：[enclosure/src/enclosure.py](enclosure/src/enclosure.py)（顶部集中管理屏幕、电池、卡扣松紧与接缝间隙）
-- 校验与渲染脚本：`enclosure/src/check_interference.py`（干涉检测）与 `enclosure/src/render_preview.py`（Blender 渲染）
+- 参数化源码：[enclosure/src/enclosure.py](enclosure/src/enclosure.py)（顶部集中管理屏幕、电池、卡扣松紧、接缝间隙与顶盖净高）
+- 校验与渲染脚本：`enclosure/src/check_interference.py`（干涉、六自由度限位与三维走线通道检测）、`enclosure/src/render_preview.py` 与 `enclosure/src/render_cap.py`（Blender 渲染）
 
 ---
 
@@ -247,18 +259,24 @@ flowchart LR
 │   │   ├── xiao-plus-23p-top.jpg
 │   │   └── xiao-standard-14p-top.jpg
 │   └── renders/
+│       ├── enclosure-cap-cutaway.png
 │       ├── enclosure-cutaway.png
+│       ├── enclosure-full-plate.png
 │       ├── enclosure-pcb-side.png
 │       ├── enclosure-print-plate.png
-│       └── enclosure-screen-side.png
+│       ├── enclosure-screen-side.png
+│       └── enclosure-with-sensor-cap.png
 ├── enclosure/
 │   ├── out/
-│   │   ├── xiao_enclosure_plate.3mf
-│   │   └── xiao_enclosure_plate.step
+│   │   ├── xiao_enclosure_full_4part_plate.{3mf,step}
+│   │   ├── xiao_enclosure_plate.{3mf,step}
+│   │   ├── xiao_sensor_cap.{3mf,step}
+│   │   └── xiao_top_frame.{3mf,step}
 │   └── src/
 │       ├── check_interference.py
 │       ├── enclosure.py
 │       ├── inspect_pcb.py
+│       ├── render_cap.py
 │       └── render_preview.py
 ├── hardware/
 │   ├── docs/

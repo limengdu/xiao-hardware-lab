@@ -159,7 +159,7 @@ def main():
         model.center,
         model.size.length,
         Vector((0.95, -1.25, 0.95)),
-        OUT_DIR / f"hero_pcb_side{'_draft' if MODE != 'final' else ''}.png",
+        OUT_DIR / (f"enclosure-pcb-side.png" if MODE == "final" else "hero_pcb_side_draft.png"),
     )
 
     # Flip screen-side up cleanly by pivoting around model.center using a parent empty
@@ -177,7 +177,7 @@ def main():
         model.center,
         model.size.length,
         Vector((0.78, -1.10, 1.25)),
-        OUT_DIR / f"hero_screen_side{'_draft' if MODE != 'final' else ''}.png",
+        OUT_DIR / (f"enclosure-screen-side.png" if MODE == "final" else "hero_screen_side_draft.png"),
     )
 
 
